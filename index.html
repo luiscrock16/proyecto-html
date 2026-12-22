@@ -328,7 +328,7 @@
             <button class="btn btn-secondary btn-sm" onclick="app.filterStaff('Bachillerato', this)">Bachillerato</button>
             <button class="btn btn-secondary btn-sm" onclick="app.filterStaff('Secretaría', this)">Secretaría</button>
           </div>
-          <div style="width: 260px;">
+          <div style="width: 100%; max-width: 280px; flex: 1 1 220px;">
             <input type="text" id="staff-search-input" class="form-control" placeholder="🔍 Buscar docente o cargo..." oninput="app.searchStaff(this.value)">
           </div>
         </div>
@@ -378,7 +378,7 @@
             <button class="btn btn-secondary btn-sm" onclick="app.filterNews('academico')" id="btn-cat-academico">Académico</button>
             <button class="btn btn-secondary btn-sm" onclick="app.filterNews('comunicado')" id="btn-cat-comunicado">Comunicados</button>
           </div>
-          <div style="width: 280px;">
+          <div style="width: 100%; max-width: 300px; flex: 1 1 240px;">
             <input type="text" id="news-search-input" class="form-control" placeholder="🔍 Buscar noticia o evento..." oninput="app.searchNews(this.value)">
           </div>
         </div>
@@ -914,7 +914,7 @@
 
           <!-- 2. NOTICIAS -->
           <div id="admin-view-noticias" class="admin-subview" style="display: none;">
-            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+            <div class="admin-view-header">
               <div>
                 <h2 style="color: var(--primary);">Artículos, Noticias y Comunicados</h2>
                 <p style="color: var(--text-muted); font-size: 0.9rem;">Publica y edita el contenido informativo con imágenes locales</p>
@@ -928,7 +928,7 @@
 
           <!-- 3. EVENTOS Y CALENDARIO -->
           <div id="admin-view-eventos" class="admin-subview" style="display: none;">
-            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+            <div class="admin-view-header">
               <div>
                 <h2 style="color: var(--primary);">Calendario de Actividades y Eventos</h2>
                 <p style="color: var(--text-muted); font-size: 0.9rem;">Organiza fechas clave de actos cívicos, pastoral, deportes y reuniones</p>
@@ -942,7 +942,7 @@
 
           <!-- 4. CIRCULARES Y DOCUMENTOS -->
           <div id="admin-view-documentos" class="admin-subview" style="display: none;">
-            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+            <div class="admin-view-header">
               <div>
                 <h2 style="color: var(--primary);">Circulares, Normativas y Listas de Útiles</h2>
                 <p style="color: var(--text-muted); font-size: 0.9rem;">Sube archivos PDF locales o redacta circulares oficiales imprimibles</p>
@@ -956,7 +956,7 @@
 
           <!-- 5. HORARIOS -->
           <div id="admin-view-horarios" class="admin-subview" style="display: none;">
-            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+            <div class="admin-view-header">
               <div>
                 <h2 style="color: var(--primary);">Gestión de Horarios Académicos</h2>
                 <p style="color: var(--text-muted); font-size: 0.9rem;">Crea, edita, duplica por sección y exporta horarios semanales</p>
@@ -1221,7 +1221,7 @@
               </div>
             </div>
 
-            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 24px;">
+            <div class="form-grid-2" style="margin-bottom: 24px;">
               <div style="background: #ffffff; padding: 22px; border-radius: var(--radius-md); border: 1px solid var(--border);">
                 <h3 style="color: var(--primary); margin-bottom: 8px;">📥 Copia de Seguridad (Backup)</h3>
                 <p style="font-size: 0.86rem; color: var(--text-muted); margin-bottom: 14px;">
@@ -1252,7 +1252,7 @@
 
           <!-- 10. USUARIOS -->
           <div id="admin-view-usuarios" class="admin-subview" style="display: none;">
-            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+            <div class="admin-view-header">
               <div>
                 <h2 style="color: var(--primary);">Usuarios y Permisos Administrativos</h2>
                 <p style="color: var(--text-muted); font-size: 0.9rem;">Gestiona las cuentas para computadoras principales y secundarias</p>

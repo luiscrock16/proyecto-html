@@ -725,7 +725,7 @@ const adminApp = {
           <option value="Rechazado" ${enr.Status === 'Rechazado' ? 'selected' : ''}>Rechazado</option>
         </select>
       </div>
-      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; font-size:0.9rem;">
+      <div class="form-grid-2" style="margin-bottom: 16px; font-size:0.9rem;">
         <div style="padding:12px;border:1px solid var(--border);border-radius:6px;">
           <h5 style="color:var(--secondary);margin-bottom:8px;">Aspirante</h5>
           <p><strong>Nombre:</strong> ${app.escapeHtml(enr.StudentFirstName)} ${app.escapeHtml(enr.StudentLastName)}</p>
