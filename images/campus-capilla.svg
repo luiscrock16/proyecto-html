@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="capBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="60%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#capBg)"/>
+  <!-- Light rays -->
+  <polygon points="400,40 240,360 560,360" fill="#FFFFFF" opacity="0.08"/>
+  <!-- Stained glass arch -->
+  <path d="M295,350 L295,180 C295,105 505,105 505,180 L505,350 Z" fill="#EFF6FF" opacity="0.15" stroke="#93C5FD" stroke-width="3"/>
+  <path d="M335,350 L335,195 C335,140 465,140 465,195 L465,350 Z" fill="#FFFFFF" opacity="0.18" stroke="#FDE68A" stroke-width="2"/>
+  <!-- Golden Cross -->
+  <rect x="392" y="145" width="16" height="125" rx="3" fill="#FBBF24"/>
+  <rect x="355" y="182" width="90" height="16" rx="3" fill="#FBBF24"/>
+  <!-- Altar -->
+  <rect x="315" y="325" width="170" height="45" rx="4" fill="#FFFFFF"/>
+  <rect x="328" y="335" width="144" height="6" fill="#2563EB"/>
+  <text x="400" y="422" font-family="'Segoe UI', Arial, sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle">CAPILLA Y PASTORAL EDUCATIVA</text>
+  <text x="400" y="452" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#DBEAFE" text-anchor="middle">Fe, Valores Cristianos y Servicio a la Comunidad</text>
+</svg>

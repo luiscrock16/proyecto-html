@@ -1,0 +1,115 @@
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-size: 10pt;
+    margin: 0;
+    padding: 0;
+  }
+
+  .alert-ticker,
+  .site-header,
+  .site-footer,
+  .top-bar,
+  .hero,
+  .quick-dock-wrap,
+  .schedule-finder,
+  .schedule-actions,
+  .admin-sidebar,
+  .nav-container,
+  .modal-overlay,
+  .toast-container,
+  .no-print {
+    display: none !important;
+  }
+
+  .main-content {
+    max-width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .schedule-sheet {
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    page-break-after: always;
+  }
+
+  .schedule-header-print {
+    display: flex !important;
+    border-bottom: 2px solid #1e3a8a !important;
+    padding-bottom: 12px !important;
+    margin-bottom: 14px !important;
+  }
+
+  .schedule-student-banner {
+    background: #eff6ff !important;
+    border: 1px solid #1e3a8a !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .schedule-table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+    page-break-inside: avoid;
+  }
+
+  .schedule-table th,
+  .schedule-table td {
+    border: 1px solid #000000 !important;
+    padding: 6px 4px !important;
+    font-size: 8.5pt !important;
+    text-align: center !important;
+  }
+
+  .schedule-table th {
+    background-color: #1e3a8a !important;
+    color: #ffffff !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .schedule-table .time-col {
+    background-color: #f1f5f9 !important;
+    font-weight: bold;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .schedule-table .recess-row td {
+    background-color: #fef3c7 !important;
+    font-weight: bold;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .room-badge {
+    border: 1px solid #94a3b8;
+    background: #e2e8f0 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .schedule-signatures {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr 1fr !important;
+    gap: 30px !important;
+    margin-top: 38px !important;
+    page-break-inside: avoid;
+  }
+
+  .signature-line {
+    border-top: 1px solid #000000 !important;
+    padding-top: 6px !important;
+    font-size: 9pt !important;
+    color: #000000 !important;
+  }
+
+  @page {
+    size: letter landscape;
+    margin: 1cm;
+  }
+}

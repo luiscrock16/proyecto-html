@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bibBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bibBg)"/>
+  <!-- Bookshelves -->
+  <rect x="120" y="95" width="560" height="245" rx="10" fill="#FFFFFF" opacity="0.12" stroke="#93C5FD" stroke-width="2"/>
+  <line x1="120" y1="175" x2="680" y2="175" stroke="#DBEAFE" stroke-width="4"/>
+  <line x1="120" y1="255" x2="680" y2="255" stroke="#DBEAFE" stroke-width="4"/>
+  <!-- Books row 1 -->
+  <rect x="150" y="118" width="24" height="55" rx="2" fill="#FFFFFF"/>
+  <rect x="178" y="124" width="20" height="49" rx="2" fill="#93C5FD"/>
+  <rect x="202" y="115" width="26" height="58" rx="2" fill="#FBBF24"/>
+  <rect x="232" y="122" width="22" height="51" rx="2" fill="#60A5FA"/>
+  <rect x="520" y="118" width="24" height="55" rx="2" fill="#FFFFFF"/>
+  <rect x="548" y="125" width="22" height="48" rx="2" fill="#38BDF8"/>
+  <rect x="574" y="116" width="26" height="57" rx="2" fill="#FBBF24"/>
+  <!-- Open Book centerpiece -->
+  <g transform="translate(310, 200)">
+    <path d="M90,18 C65,4 22,4 0,14 L0,96 C22,86 65,86 90,100 C115,86 158,86 180,96 L180,14 C158,4 115,4 90,18 Z" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="3"/>
+    <line x1="90" y1="18" x2="90" y2="100" stroke="#1E3A8A" stroke-width="3"/>
+    <line x1="18" y1="36" x2="72" y2="36" stroke="#60A5FA" stroke-width="3"/>
+    <line x1="18" y1="52" x2="70" y2="52" stroke="#93C5FD" stroke-width="3"/>
+    <line x1="18" y1="68" x2="62" y2="68" stroke="#93C5FD" stroke-width="3"/>
+    <line x1="108" y1="36" x2="162" y2="36" stroke="#60A5FA" stroke-width="3"/>
+    <line x1="108" y1="52" x2="160" y2="52" stroke="#93C5FD" stroke-width="3"/>
+    <line x1="108" y1="68" x2="150" y2="68" stroke="#93C5FD" stroke-width="3"/>
+  </g>
+  <text x="400" y="415" font-family="'Segoe UI', Arial, sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle">BIBLIOTECA Y SALA DE LECTURA</text>
+  <text x="400" y="446" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#DBEAFE" text-anchor="middle">Espacio de Investigación, Lectura y Aprendizaje Activo</text>
+</svg>

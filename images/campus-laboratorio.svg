@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="labBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#labBg)"/>
+  <!-- Grid pattern -->
+  <g stroke="#3B82F6" stroke-width="1" opacity="0.16">
+    <line x1="0" y1="100" x2="800" y2="100"/><line x1="0" y1="200" x2="800" y2="200"/>
+    <line x1="0" y1="300" x2="800" y2="300"/><line x1="0" y1="400" x2="800" y2="400"/>
+    <line x1="160" y1="0" x2="160" y2="500"/><line x1="320" y1="0" x2="320" y2="500"/>
+    <line x1="480" y1="0" x2="480" y2="500"/><line x1="640" y1="0" x2="640" y2="500"/>
+  </g>
+  <!-- Monitor / Workstation -->
+  <rect x="130" y="130" width="240" height="165" rx="12" fill="#FFFFFF" stroke="#60A5FA" stroke-width="4"/>
+  <rect x="148" y="148" width="204" height="120" rx="6" fill="#0F172A"/>
+  <!-- Code lines -->
+  <rect x="165" y="168" width="90" height="8" rx="4" fill="#38BDF8"/>
+  <rect x="165" y="188" width="145" height="8" rx="4" fill="#60A5FA"/>
+  <rect x="185" y="208" width="120" height="8" rx="4" fill="#FBBF24"/>
+  <rect x="185" y="228" width="100" height="8" rx="4" fill="#93C5FD"/>
+  <rect x="165" y="248" width="75" height="8" rx="4" fill="#34D399"/>
+  <rect x="225" y="295" width="50" height="32" fill="#CBD5E1"/>
+  <rect x="190" y="325" width="120" height="12" rx="6" fill="#FFFFFF"/>
+  <!-- Microscope & Flask -->
+  <g transform="translate(460, 115)">
+    <path d="M90 210 L195 210 L195 224 L90 224 Z" fill="#FFFFFF"/>
+    <path d="M165 210 C195 160 190 95 150 65" fill="none" stroke="#93C5FD" stroke-width="14" stroke-linecap="round"/>
+    <rect x="115" y="35" width="26" height="90" rx="4" transform="rotate(28 128 80)" fill="#FFFFFF"/>
+    <rect x="110" y="145" width="60" height="10" rx="3" fill="#60A5FA"/>
+    <circle cx="155" cy="70" r="10" fill="#FBBF24"/>
+  </g>
+  <!-- Beaker -->
+  <path d="M450 260 L470 260 L488 335 C490 342 485 348 478 348 L442 348 C435 348 430 342 432 335 Z" fill="#38BDF8" opacity="0.8" stroke="#FFFFFF" stroke-width="3"/>
+  <circle cx="458" cy="298" r="5" fill="#FFFFFF"/>
+  <circle cx="468" cy="316" r="4" fill="#FFFFFF"/>
+  <text x="400" y="415" font-family="'Segoe UI', Arial, sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle">LABORATORIO DE CIENCIAS Y ROBÓTICA</text>
+  <text x="400" y="446" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#93C5FD" text-anchor="middle">Experimentación, Informática y Pensamiento Científico</text>
+</svg>
